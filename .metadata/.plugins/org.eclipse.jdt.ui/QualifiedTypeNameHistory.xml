@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<qualifiedTypeNameHistroy>
+    <fullyQualifiedTypeName name="org.springframework.cloud.netflix.eureka.server.EnableEurekaServer"/>
+    <fullyQualifiedTypeName name="lombok.Data"/>
+    <fullyQualifiedTypeName name="lombok.Setter"/>
+    <fullyQualifiedTypeName name="lombok.Getter"/>
+    <fullyQualifiedTypeName name="lombok.NoArgsConstructor"/>
+    <fullyQualifiedTypeName name="lombok.AllArgsConstructor"/>
+    <fullyQualifiedTypeName name="lombok.ToString"/>
+    <fullyQualifiedTypeName name="com.mx.Biblioteca.Repository.BibliotecaRepository"/>
+    <fullyQualifiedTypeName name="com.mx.Biblioteca.Service.BibliotecaService"/>
+    <fullyQualifiedTypeName name="com.mx.Biblioteca.Entity.Biblioteca"/>
+    <fullyQualifiedTypeName name="org.springframework.data.jpa.repository.JpaRepository"/>
+    <fullyQualifiedTypeName name="com.mx.Autores.Repository.AutorRepository"/>
+    <fullyQualifiedTypeName name="com.mx.Autores.Service.AutorService"/>
+    <fullyQualifiedTypeName name="com.mx.Autores.Entity.Autor"/>
+    <fullyQualifiedTypeName name="com.mx.Libros.Repository.LibroRepository"/>
+    <fullyQualifiedTypeName name="com.mx.Libros.DTOs.AutorDTO"/>
+    <fullyQualifiedTypeName name="com.mx.Libros.DTOs.BibliotecaDTO"/>
+    <fullyQualifiedTypeName name="com.mx.Libros.Service.LibroService"/>
+    <fullyQualifiedTypeName name="com.mx.Libros.Entity.Libro"/>
+    <fullyQualifiedTypeName name="com.mx.Libros.DTOs.LibroDetalleDTO"/>
+    <fullyQualifiedTypeName name="com.mx.Usuarios.Repository.UsuarioRepository"/>
+    <fullyQualifiedTypeName name="com.mx.Usuarios.Service.UsuarioService"/>
+    <fullyQualifiedTypeName name="com.mx.Usuarios.Entity.Usuario"/>
+</qualifiedTypeNameHistroy>

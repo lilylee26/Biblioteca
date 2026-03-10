@@ -1,0 +1,17 @@
+package com.mx.Libros.DTOs;
+
+public class LibroDetalleDTO {
+    private Long id;
+    private String titulo;
+    private String isbn;
+    private Integer anioPublicacion;
+    private String editorial;
+
+    private Long autorId;
+    private String autorNombre;
+
+    private Long bibliotecaId;
+    private String bibliotecaNombre;
+
+
+}

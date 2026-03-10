@@ -1,0 +1,5 @@
+package com.mx.Usuarios.Entity;
+
+public class Usuario {
+
+}

@@ -1,0 +1,8 @@
+package com.mx.Libros.DTOs;
+
+public class AutorDTO {
+
+	private Long idAutor;
+	private String nombre;
+
+}

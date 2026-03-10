@@ -1,0 +1,7 @@
+package com.mx.Libros.DTOs;
+
+public class BibliotecaDTO {
+	private Long idBiblioteca;
+	private String nombre;
+
+}

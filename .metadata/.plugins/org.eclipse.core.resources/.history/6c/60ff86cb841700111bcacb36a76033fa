@@ -1,0 +1,5 @@
+package com.mx.Libros.DTOs;
+
+public class LibroDetalleDTO {
+
+}

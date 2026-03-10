@@ -1,0 +1,5 @@
+package com.mx.Libros.Repository;
+
+public interface LibroRepository {
+
+}
